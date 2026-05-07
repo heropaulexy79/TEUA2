@@ -45,7 +45,7 @@ export function HeroSlider() {
   }, []);
 
   return (
-    <section className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden bg-background">
+    <section className="relative min-h-screen flex items-center justify-center pt-32 pb-20 overflow-hidden bg-background">
       <AnimatePresence mode="wait">
         <motion.div
           key={currentSlide}
