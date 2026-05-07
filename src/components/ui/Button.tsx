@@ -4,7 +4,7 @@ import { ButtonHTMLAttributes, forwardRef, useRef } from "react";
 import { motion, useSpring } from "framer-motion";
 import { cn } from "@/lib/utils";
 
-interface ButtonProps extends ButtonHTMLAttributes<HTMLButtonElement> {
+interface ButtonProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement>, "onAnimationStart" | "onDragStart" | "onDragEnd" | "onDrag"> {
   variant?: "primary" | "secondary" | "outline" | "ghost";
   size?: "sm" | "md" | "lg";
   disableMagnetic?: boolean;
